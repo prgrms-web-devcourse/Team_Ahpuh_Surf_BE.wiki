@@ -1,4 +1,4 @@
-### [✨ 팀 노션](https://www.notion.so/backend-devcourse/8-Ah-puh-Surf-ccc0a5922b8e4f638d6e897b4eb575a6)
+### [✨ 팀 노션 \<Ah-puh>](https://www.notion.so/backend-devcourse/8-Ah-puh-Surf-ccc0a5922b8e4f638d6e897b4eb575a6)
 - [기획서](https://github.com/prgrms-web-devcourse/Team_Ahpuh_Surf_BE/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [와이어프레임(Figma)](https://www.figma.com/file/4ilVQ7Ve54ueYUudSzJBo4/Surf)
 
