@@ -1,1 +1,1 @@
-asd
+### [팀 노션](https://www.notion.so/backend-devcourse/8-Ah-puh-Surf-ccc0a5922b8e4f638d6e897b4eb575a6)
